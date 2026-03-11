@@ -1,0 +1,57 @@
+<resources>
+    <string name="app_name">Product Browser</string>
+    <string name="cyclone">Cyclone</string>
+    <string name="open_github">Open github</string>
+    <string name="run">Run</string>
+    <string name="stop">Stop</string>
+    <string name="theme">Theme</string>
+
+    <!-- Generic / Shared -->
+    <string name="search">Search</string>
+    <string name="search_products_hint">Search products...</string>
+    <string name="cancel">Cancel</string>
+    <string name="back">Back</string>
+    <string name="share">Share</string>
+    <string name="in_stock">In Stock</string>
+    <string name="low_stock">Low Stock</string>
+    <string name="try_again">Try Again</string>
+    <string name="something_went_wrong">Something went wrong!</string>
+    <string name="no_more_items">No more Items</string>
+    <string name="go">Go</string>
+    <string name="image">Image</string>
+    <string name="rating">Rating</string>
+    <string name="remove">Remove</string>
+
+    <!-- Bottom Navigation Bar -->
+    <string name="nav_home">Home</string>
+    <string name="nav_categories">Categories</string>
+    <string name="nav_wishlist">Wishlist</string>
+    <string name="nav_profile">Profile</string>
+
+    <!-- Product Details Screen -->
+    <string name="product_details_title">Product Details</string>
+    <string name="customer_reviews">Customer Reviews</string>
+    <string name="no_reviews_yet">No reviews yet.</string>
+    <string name="add_to_cart">Add to Cart</string>
+    <string name="read_more">Read more</string>
+    <string name="show_less">Show less</string>
+    <string name="sku">SKU</string>
+    <string name="category">Category</string>
+    <string name="weight">Weight</string>
+    <string name="dimensions">Dimensions</string>
+    <string name="warranty">Warranty</string>
+    <string name="shipping">Shipping</string>
+    <string name="not_available_na">N/A</string>
+    <string name="anonymous">Anonymous</string>
+
+    <!-- Search Screen -->
+    <string name="recent_searches">Recent Searches</string>
+    <string name="clear_all">Clear All</string>
+    <string name="history">History</string>
+    <string name="popular_categories">Popular Categories</string>
+    <string name="no_results_found">No results found</string>
+    <string name="search_empty_hint">Try searching with different keywords or browse our catalog.</string>
+    <string name="browse_all_products">Browse All Products</string>
+    <string name="clear">Clear</string>
+
+</resources>
